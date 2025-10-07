@@ -1,0 +1,12 @@
+print("i alwais cam back")
+#print(65737388786205)
+print(2 + 2 + 3 + 7)
+print(7 - 9)
+print(7 * 6)
+print(9 / 3)
+print("ban ot Artura")
+print("Niki " + "ta")
+print('5' + '2')
+print(56 + int("4") )
+print(str(56) + "4")
+
